@@ -1,0 +1,82 @@
+regime,vmax,Tw,policy,p_service_viol,mean_viol_s
+v35,35.0,0.0,Reactive,0.006,0.004
+v35,35.0,0.0,Shield (k=2),0.002,0.0005
+v35,35.0,0.0,Shield (worst-case bound),0.0,0.0
+v35,35.0,0.25,Reactive,1.0,1.8815
+v35,35.0,0.25,Shield (k=2),0.002,0.0005
+v35,35.0,0.25,Shield (worst-case bound),0.0,0.0
+v35,35.0,0.5,Reactive,1.0,3.7675
+v35,35.0,0.5,Shield (k=2),0.002,0.0005
+v35,35.0,0.5,Shield (worst-case bound),0.0,0.0
+v35,35.0,1.0,Reactive,1.0,7.746
+v35,35.0,1.0,Shield (k=2),0.002,0.0005
+v35,35.0,1.0,Shield (worst-case bound),0.0,0.0
+v35,35.0,2.0,Reactive,1.0,15.746
+v35,35.0,2.0,Shield (k=2),0.002,0.0005
+v35,35.0,2.0,Shield (worst-case bound),0.0,0.0
+v35,35.0,4.0,Reactive,1.0,31.746
+v35,35.0,4.0,Shield (k=2),0.004,0.001
+v35,35.0,4.0,Shield (worst-case bound),0.0,0.0
+v35,35.0,8.0,Reactive,1.0,62.7135
+v35,35.0,8.0,Shield (k=2),0.05,0.0165
+v35,35.0,8.0,Shield (worst-case bound),0.0,0.0
+v35,35.0,16.0,Reactive,1.0,84.672
+v35,35.0,16.0,Shield (k=2),0.65,0.5245
+v35,35.0,16.0,Shield (worst-case bound),0.0,0.0
+v35,35.0,32.0,Reactive,1.0,85.5955
+v35,35.0,32.0,Shield (k=2),0.902,3.7495
+v35,35.0,32.0,Shield (worst-case bound),0.0,0.0
+v60,60.0,0.0,Reactive,0.01,0.005
+v60,60.0,0.0,Shield (k=2),0.002,0.0005
+v60,60.0,0.0,Shield (worst-case bound),0.002,0.0005
+v60,60.0,0.25,Reactive,1.0,1.844
+v60,60.0,0.25,Shield (k=2),0.002,0.0005
+v60,60.0,0.25,Shield (worst-case bound),0.002,0.0005
+v60,60.0,0.5,Reactive,1.0,3.789
+v60,60.0,0.5,Shield (k=2),0.002,0.0005
+v60,60.0,0.5,Shield (worst-case bound),0.002,0.0005
+v60,60.0,1.0,Reactive,1.0,7.7805
+v60,60.0,1.0,Shield (k=2),0.004,0.001
+v60,60.0,1.0,Shield (worst-case bound),0.002,0.0005
+v60,60.0,2.0,Reactive,1.0,15.7805
+v60,60.0,2.0,Shield (k=2),0.002,0.0005
+v60,60.0,2.0,Shield (worst-case bound),0.002,0.0005
+v60,60.0,4.0,Reactive,1.0,31.7795
+v60,60.0,4.0,Shield (k=2),0.01,0.0035
+v60,60.0,4.0,Shield (worst-case bound),0.0,0.0
+v60,60.0,8.0,Reactive,1.0,52.4285
+v60,60.0,8.0,Shield (k=2),0.024,0.008
+v60,60.0,8.0,Shield (worst-case bound),0.0,0.0
+v60,60.0,16.0,Reactive,1.0,62.1005
+v60,60.0,16.0,Shield (k=2),0.446,0.316
+v60,60.0,16.0,Shield (worst-case bound),0.0,0.0
+v60,60.0,32.0,Reactive,1.0,62.4155
+v60,60.0,32.0,Shield (k=2),0.782,2.701
+v60,60.0,32.0,Shield (worst-case bound),0.0,0.0
+v97,97.0,0.0,Reactive,0.01,0.003
+v97,97.0,0.0,Shield (k=2),0.0,0.0
+v97,97.0,0.0,Shield (worst-case bound),0.0,0.0
+v97,97.0,0.25,Reactive,1.0,1.8745
+v97,97.0,0.25,Shield (k=2),0.0,0.0
+v97,97.0,0.25,Shield (worst-case bound),0.0,0.0
+v97,97.0,0.5,Reactive,1.0,3.846
+v97,97.0,0.5,Shield (k=2),0.0,0.0
+v97,97.0,0.5,Shield (worst-case bound),0.0,0.0
+v97,97.0,1.0,Reactive,1.0,7.841
+v97,97.0,1.0,Shield (k=2),0.0,0.0
+v97,97.0,1.0,Shield (worst-case bound),0.0,0.0
+v97,97.0,2.0,Reactive,1.0,15.835
+v97,97.0,2.0,Shield (k=2),0.0,0.0
+v97,97.0,2.0,Shield (worst-case bound),0.0,0.0
+v97,97.0,4.0,Reactive,1.0,29.3275
+v97,97.0,4.0,Shield (k=2),0.004,0.001
+v97,97.0,4.0,Shield (worst-case bound),0.0,0.0
+v97,97.0,8.0,Reactive,1.0,40.6775
+v97,97.0,8.0,Shield (k=2),0.008,0.0025
+v97,97.0,8.0,Shield (worst-case bound),0.0,0.0
+v97,97.0,16.0,Reactive,1.0,46.1785
+v97,97.0,16.0,Shield (k=2),0.244,0.16
+v97,97.0,16.0,Shield (worst-case bound),0.0,0.0
+v97,97.0,32.0,Reactive,1.0,46.049
+v97,97.0,32.0,Shield (k=2),0.626,1.728
+v97,97.0,32.0,Shield (worst-case bound),0.0,0.0

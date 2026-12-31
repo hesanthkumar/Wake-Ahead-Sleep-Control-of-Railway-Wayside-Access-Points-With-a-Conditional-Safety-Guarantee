@@ -1,0 +1,10 @@
+Tw,policy,passes,avail_violating,service_violating
+1.0,Shield (k=0),60,26,26
+1.0,Shield (k=2),60,26,26
+1.0,Shield (worst-case bound),60,0,0
+8.0,Shield (k=0),60,60,60
+8.0,Shield (k=2),60,60,58
+8.0,Shield (worst-case bound),60,0,0
+16.0,Shield (k=0),60,60,60
+16.0,Shield (k=2),60,60,60
+16.0,Shield (worst-case bound),60,0,0
