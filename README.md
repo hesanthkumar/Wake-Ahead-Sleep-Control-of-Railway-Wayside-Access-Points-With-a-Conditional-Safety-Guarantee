@@ -27,3 +27,6 @@ Please cite the associated research paper when using this code.
 
 ## License
 License information will be added separately.
+## Copyright
+© 2026 Hesanth Kumar A and S. G. Hymlin Rose. All rights reserved.
+No reuse or redistribution without written permission from the authors.
